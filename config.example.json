@@ -1,0 +1,16 @@
+{
+  "token_file": "/root/.cloudflare-mail-dns",
+  "server_ip": "203.0.113.10",
+  "webroot_template": "/var/www/vhosts/{domain}/mta-sts.{domain}",
+  "mta_sts_warn_days": 21,
+  "dane_alert_after": 3,
+  "domains": [
+    {
+      "name": "example.com",
+      "token": "EXAMPLE",
+      "zone_id": "0123456789abcdef0123456789abcdef",
+      "mx": "mail.example.com",
+      "mta_sts": true
+    }
+  ]
+}
